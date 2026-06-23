@@ -1,16 +1,14 @@
 # Hi 👋, I'm Arjun Awasthi
 
-### AI Enthusiast | Software Developer | Research Intern
+### AI Enthusiast | Software Developer
 
-I'm a **B.Tech Computer Science student at SRM University AP** with a strong interest in **Artificial Intelligence, Machine Learning, Computer Vision, and Software Development**. I enjoy building intelligent applications, full-stack web platforms, and solving real-world problems through technology.
+I'm a **B.Tech Computer Science student at SRM University AP** with a strong interest in **Artificial Intelligence, Machine Learning, Computer Vision, and Software Development**. I enjoy building intelligent applications, solving complex problems, and continuously learning new technologies.
 
-🔭 Currently exploring **AI-powered applications, Deep Learning, Computer Vision, and RAG systems**
+🔭 Interested in **AI, Machine Learning, Software Development, and Full-Stack Development**
 
-🌱 Learning **Advanced Machine Learning, LLMs, System Design, and Scalable Web Development**
+🌱 Currently learning **Advanced DSA, Machine Learning, Deep Learning, and System Design**
 
-💡 Interested in **AI Engineering, Software Development, Full Stack Development, and Research**
-
-🎯 Looking for opportunities in **Software Development Engineering (SDE), AI/ML Engineering, and Research Roles**
+🎯 Seeking opportunities in **Software Development and AI/ML Roles**
 
 ---
 
@@ -19,9 +17,9 @@ I'm a **B.Tech Computer Science student at SRM University AP** with a strong int
 * 🎓 B.Tech in Computer Science & Engineering (AIML), SRM University AP
 * 📈 CGPA: **8.75/10**
 * 🏆 Top 15% of Cohort
-* 🔬 Research Intern in **IoT & Audio Intelligence**
 * 💻 Strong foundation in Data Structures & Algorithms
-* 🤖 Passionate about AI, Deep Learning, Computer Vision, and Full-Stack Development
+* 🤖 Passionate about Artificial Intelligence and Software Engineering
+* 🚀 Quick learner who enjoys turning ideas into working software
 
 ---
 
@@ -66,58 +64,6 @@ I'm a **B.Tech Computer Science student at SRM University AP** with a strong int
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![REST API](https://img.shields.io/badge/REST-02569B?style=for-the-badge)
-
----
-
-## 🔬 Research Experience
-
-### Research Intern – IoT & Audio Intelligence
-
-**SRM University AP (Jun 2025 – Aug 2025)**
-
-* Built Python-based IoT pipelines converting sensor signals into MIDI events.
-* Reduced processing overhead by 40%.
-* Improved data transmission latency by 30% across edge devices.
-* Analyzed 10,000+ signal samples for anomaly detection and pattern discovery.
-
----
-
-## 🚀 Featured Projects
-
-### SigMatch – Signature Verification System
-
-**PyTorch | FastAPI | React**
-
-* Developed a Siamese Neural Network for signature verification.
-* Achieved 90%+ verification accuracy.
-* Built real-time API inference with response times below 200ms.
-* Integrated Swagger/OpenAPI documentation.
-
-### Train Reservation System
-
-**React | Node.js | REST APIs | WebSockets**
-
-* Real-time train search and booking platform.
-* QR-based payment simulation.
-* Live booking updates through WebSockets.
-* User dashboard with authentication and booking management.
-
-### Wedding Planner Platform
-
-**PHP | MySQL | JavaScript**
-
-* Multi-service wedding management system.
-* Vendor and customer role-based authentication.
-* Booking management and availability tracking.
-* Normalized relational database design.
-
----
-
-## 🏆 Certifications
-
-* Oracle Certified Professional: Java SE 17 Developer
-* Google Generative AI Fundamentals
 
 ---
 
@@ -133,4 +79,4 @@ I'm a **B.Tech Computer Science student at SRM University AP** with a strong int
 
 ### 💡 Quote
 
-> "Building intelligent systems today to solve tomorrow's challenges."
+> "Code, Learn, Build, Repeat."
