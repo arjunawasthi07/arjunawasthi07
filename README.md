@@ -26,9 +26,9 @@ I'm a **B.Tech Computer Science student at SRM University AP** with a strong int
 ## 🌐 Connect With Me
 
 * 📧 Email: **[arjun.awasthi2473@gmail.com](mailto:arjun.awasthi2473@gmail.com)**
-* 💼 LinkedIn: [www.linkedin.com/in/arjun-awasthi](http://www.linkedin.com/in/arjun-awasthi)
+* 💼 LinkedIn: [www.linkedin.com/in/arjun-awasthi](https://www.linkedin.com/in/arjun1912awasthi/)
 * 💻 GitHub: https://github.com/arjunawasthi07
-* 🧩 LeetCode: https://leetcode.com
+* 🧩 LeetCode: https://leetcode.com/u/iarjuna07/
 
 ---
 
