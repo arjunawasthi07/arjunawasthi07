@@ -15,8 +15,7 @@ I'm a **B.Tech Computer Science student at SRM University AP** with a strong int
 ## 🚀 About Me
 
 * 🎓 B.Tech in Computer Science & Engineering (AIML), SRM University AP
-* 📈 CGPA: **8.75/10**
-* 🏆 Top 15% of Cohort
+* 📈 CGPA: **8.76/10**
 * 💻 Strong foundation in Data Structures & Algorithms
 * 🤖 Passionate about Artificial Intelligence and Software Engineering
 * 🚀 Quick learner who enjoys turning ideas into working software
